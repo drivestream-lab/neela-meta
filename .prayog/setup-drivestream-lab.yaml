@@ -1,0 +1,19 @@
+# The programme's setup facts (launchpad docs/setup-file.md). A ride-hailing programme.
+apiVersion: launchpad/v1
+kind: Setup
+org: drivestream-lab
+code_host: github
+prayog:
+  source: https://github.com/drivestream-lab/prayog-skills
+  ref: bfb671e6f7c2f00fa7529a0e202774ae0f230148   # contract-v3 (local commits, mounted for the walk)
+  channel: pre-release
+branches: {integration: develop, release: main}
+board: {name: neela Board}
+teams: [neela-pm, neela-arch, neela-release, neela-rides, neela-drivers, neela-rider, neela-ops-tools, neela-platform]
+repos:
+  neela-meta:      {role: meta, stack: meta-pm, visibility: public, teams: {neela-pm: maintain, neela-arch: push}}
+  neela-rides:     {role: service, stack: python-backend, visibility: public, teams: {neela-rides: push}}
+  neela-drivers:   {role: service, stack: python-backend, visibility: public, teams: {neela-drivers: push}}
+  neela-rider-app: {role: frontend, stack: nextjs-frontend, visibility: public, teams: {neela-rider: push}}
+  neela-console:   {role: frontend, stack: nextjs-frontend, visibility: public, teams: {neela-ops-tools: push}}
+  neela-common:    {role: service, stack: python-backend, visibility: public, teams: {neela-platform: push}}

@@ -1,0 +1,10 @@
+# Delivery knowledge per repo (prayog docs/delivery-file.md).
+apiVersion: prayog/v1
+kind: ServiceCatalog
+services:
+  neela-meta:      {owner: neela-pm, type: meta, description: "Programme meta repo"}
+  neela-rides:     {owner: neela-rides, type: service, description: "Rides API; a ride's lifecycle from request to completion", providesApis: [rides-api, ride-events], consumesApis: [ride-types]}
+  neela-drivers:   {owner: neela-drivers, type: service, description: "Driver availability and last known location; tells a driver about an assignment", providesApis: [drivers-api, driver-events], consumesApis: [ride-events, ride-types]}
+  neela-rider-app: {owner: neela-rider, type: service, description: "Rider app; request a ride and follow it", consumesApis: [rides-api]}
+  neela-console:   {owner: neela-ops-tools, type: service, description: "Ops console; dispatchers assign drivers to requested rides", consumesApis: [rides-api, drivers-api]}
+  neela-common:    {owner: neela-platform, type: library, description: "Shared types library (RideStatus, DriverStatus)", providesApis: [ride-types]}

@@ -1,0 +1,21 @@
+# The programme's delivery choices (prayog docs/delivery-file.md).
+apiVersion: prayog/v1
+kind: Delivery
+deciders:
+  intent-decider: neela-pm
+  design-decider: neela-arch
+  release-decider: neela-release
+  housekeeping-decider: neela-arch
+programme_code: NEL
+autonomy:
+  authorize: {"*": agent}
+repos:
+  neela-meta: {code: META}
+  neela-rides: {code: RID}
+  neela-drivers: {code: DRV}
+  neela-rider-app: {code: APP}
+  neela-console: {code: CON}
+  neela-common: {code: COM}
+stacks:
+  meta-pm:
+    skills: [strategy-red-team]
