@@ -5,7 +5,7 @@ org: drivestream-lab
 code_host: github
 prayog:
   source: https://github.com/drivestream-lab/prayog-skills
-  ref: bfb671e6f7c2f00fa7529a0e202774ae0f230148   # contract-v3 (local commits, mounted for the walk)
+  ref: 7a482086e1531d1a349207611e6e19c4c2f89491   # contract-v3 (local commits, mounted for the walk)
   channel: pre-release
 branches: {integration: develop, release: main}
 board: {name: neela Board}
