@@ -1,0 +1,46 @@
+{
+  "manifest_schema": 1,
+  "org": "drivestream-lab",
+  "code_host": "github",
+  "meta_repo": "neela-meta",
+  "branches": {
+    "integration": "develop",
+    "feature": "feature/{id}",
+    "release": "main"
+  },
+  "board": {
+    "name": "neela Board"
+  },
+  "repos": {
+    "neela-meta": {
+      "role": "meta",
+      "stack": "meta-pm",
+      "status": "live"
+    },
+    "neela-rides": {
+      "role": "service",
+      "stack": "python-backend",
+      "status": "live"
+    },
+    "neela-drivers": {
+      "role": "service",
+      "stack": "python-backend",
+      "status": "live"
+    },
+    "neela-rider-app": {
+      "role": "frontend",
+      "stack": "nextjs-frontend",
+      "status": "live"
+    },
+    "neela-console": {
+      "role": "frontend",
+      "stack": "nextjs-frontend",
+      "status": "live"
+    },
+    "neela-common": {
+      "role": "service",
+      "stack": "python-backend",
+      "status": "live"
+    }
+  }
+}
