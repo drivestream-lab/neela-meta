@@ -366,7 +366,9 @@
       "drops": [
         "docs/impact/{id}-questions.md",
         "docs/solution/{id}-questions.md",
-        "docs/solution/{id}-review.md"
+        "docs/solution/{id}-review.md",
+        "docs/solution/{id}-rival.md",
+        "docs/solution/{id}-decisions.md"
       ],
       "sign": "/sign-gate solution {id}"
     },
@@ -538,6 +540,7 @@
     }
   },
   "item_id": "^[A-Za-z][A-Za-z0-9]*(?:-[A-Za-z0-9]+)+$",
+  "item_id_revision": "-{rrr}",
   "item_ids": {
     "initiative": "INIT-{prog}-{nnn}",
     "enhancement": "ENH-{prog}-{nnn}",
