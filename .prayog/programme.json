@@ -15,32 +15,44 @@
     "neela-meta": {
       "role": "meta",
       "stack": "meta-pm",
-      "status": "live"
+      "status": "live",
+      "required_checks": {},
+      "check_apps": {}
     },
     "neela-rides": {
       "role": "service",
       "stack": "python-backend",
-      "status": "live"
+      "status": "live",
+      "required_checks": {},
+      "check_apps": {}
     },
     "neela-drivers": {
       "role": "service",
       "stack": "python-backend",
-      "status": "live"
+      "status": "live",
+      "required_checks": {},
+      "check_apps": {}
     },
     "neela-rider-app": {
       "role": "frontend",
       "stack": "nextjs-frontend",
-      "status": "live"
+      "status": "live",
+      "required_checks": {},
+      "check_apps": {}
     },
     "neela-console": {
       "role": "frontend",
       "stack": "nextjs-frontend",
-      "status": "live"
+      "status": "live",
+      "required_checks": {},
+      "check_apps": {}
     },
     "neela-common": {
       "role": "service",
       "stack": "python-backend",
-      "status": "live"
+      "status": "live",
+      "required_checks": {},
+      "check_apps": {}
     }
   }
 }
