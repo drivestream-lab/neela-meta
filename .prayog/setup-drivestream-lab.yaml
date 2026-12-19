@@ -5,7 +5,7 @@ org: drivestream-lab
 code_host: github
 prayog:
   source: https://github.com/drivestream-lab/prayog-skills
-  ref: efa633bf6b94393e9a75b51dd496bb8eb2e3a5a0   # contract-v3 on GitHub: the rc.9.2 work (spec-first stubs), walked before its release
+  ref: a0a66a05fcb7182e55b16b432ad776ff203e9650   # contract-v3 on GitHub: the rc.9.2 work (artifacts, not toolchain), walked before its release
   channel: pre-release
 branches: {integration: develop, release: main}
 board: {name: neela Board}
